@@ -1,0 +1,12 @@
+[
+  { "id": 1, "agentCode": "AGT1001", "fullName": "Alice Johnson", "passwordHash": "$2b$10$n/a5gZ.drONMFn2MDevxJe2VGdZXXIWX3ojiHkC/U.78BkR0MDsZy", "role": "Admin", "createdAt": "2026-03-08T15:00:00Z" },
+  { "id": 2, "agentCode": "AGT1002", "fullName": "Bob Smith", "passwordHash": "$2b$10$hnIQW/x.hzVPJPLBojaWV.WqNREwqEjdkROG.qFgnqszsMqJLhmIu", "role": "Agent", "createdAt": "2026-03-07T10:30:00Z" },
+  { "id": 3, "agentCode": "AGT1003", "fullName": "Charlie Davis", "passwordHash": "$2b$10$yI8DfuOL/heuJM80oZUjoekaGxP9vLCMBXR2zHOLeCdZ74KaqyVTm", "role": "Agent", "createdAt": "2026-03-06T09:15:00Z" },
+  { "id": 4, "agentCode": "AGT1004", "fullName": "Diana Prince", "passwordHash": "$2b$10$RdhBJh/gsEdzzdzx5PH.w.6ALkXg/04bNl0RK.r4uIr7juBlxBAPO", "role": "Admin", "createdAt": "2026-03-05T14:20:00Z" },
+  { "id": 5, "agentCode": "AGT1005", "fullName": "Ethan Hunt", "passwordHash": "$2b$10$y2CxYOWXgU8V1Dw6bHeVY.EbGhWECKcKTFkzAZRRadD9rCyoX/Ewq", "role": "Agent", "createdAt": "2026-03-04T11:45:00Z" },
+  { "id": 6, "agentCode": "AGT1006", "fullName": "Fiona Glenanne", "passwordHash": "$2b$10$4ONoDwUzRKXs8eObcr6B8eHG.Nyc5lQ7pvn6itddsyM2pNK7az8q2", "role": "Agent", "createdAt": "2026-03-03T08:00:00Z" },
+  { "id": 7, "agentCode": "AGT1007", "fullName": "George Costanza", "passwordHash": "$2b$10$dV2CBD856Tw9Xb1eC8XFEu1uJdtPTQFbzVySppyxqtJOTJnX.K8f2", "role": "Agent", "createdAt": "2026-03-02T16:50:00Z" },
+  { "id": 8, "agentCode": "AGT1008", "fullName": "Hannah Abbott", "passwordHash": "$2b$10$qTHyVh0nKyMNwCr6MYKLPur2pWaVA3S2F9MDXbhrYmWKhSNJCQLV.", "role": "Admin", "createdAt": "2026-03-01T12:10:00Z" },
+  { "id": 9, "agentCode": "AGT1009", "fullName": "Ian Wright", "passwordHash": "$2b$10$rbVzaCmWhB8glNpK3Vh5yu9XyE2tS886MiL3nOn5mRs8MnbGJvdoO", "role": "Agent", "createdAt": "2026-02-28T10:00:00Z" },
+  { "id": 10, "agentCode": "AGT1010", "fullName": "Julia Roberts", "passwordHash": "$2b$10$AdrMXOrMRiXasejs23eZVONwNLHkaKObrk2Xz5dsimwg/IecajHMW", "role": "Agent", "createdAt": "2026-02-27T09:30:00Z" }
+]
